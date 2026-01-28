@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Wireframes" id="merged-wireframe-layout">
+    <mxGraphModel dx="1264" dy="708" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Outer Screen Box -->
+        <mxCell id="screen" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1400" height="700" as="geometry"/>
+        </mxCell>
+
+        <!-- HOME PAGE -->
+        <mxCell id="home" value="Home Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="40" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="homeNav" value="Navigation: [Home] [Login] [Register] [Book Session] [Instructor]" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="90" width="300" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="homeBody" value="Welcome Text &amp; Buttons" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="150" width="300" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- REGISTER -->
+        <mxCell id="register" value="Register Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="40" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="registerForm" value="Form Fields:&#xa;First Name, Last Name&#xa;Email, Password&#xa;Role Dropdown&#xa;Photo Upload" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="90" width="250" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- LOGIN -->
+        <mxCell id="login" value="Login Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="40" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="loginForm" value="Form Fields:&#xa;Email&#xa;Password&#xa;Role Dropdown" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="90" width="250" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- APPLICATION -->
+        <mxCell id="apply" value="Apply as Instructor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="40" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="applyForm" value="Fields:&#xa;Name, Email, DOB&#xa;Qualification, Experience&#xa;Upload CV" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="90" width="250" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- PROFILE -->
+        <mxCell id="profile" value="User Profile Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="260" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="profileInfo" value="Profile Info:&#xa;Name, Email, Role&#xa;Profile Photo&#xa;Role-based links" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="310" width="250" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- BOOKING -->
+        <mxCell id="booking" value="Booking Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ddebf7;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="260" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="bookingForm" value="Dropdowns:&#xa;- Select Session&#xa;- Select Instructor&#xa;User email auto-filled" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="310" width="250" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- REVIEW -->
+        <mxCell id="review" value="Review Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fde9d9;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="260" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="reviewForm" value="Form:&#xa;Textarea + Rating field&#xa;Session linked from booking" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="310" width="250" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- LEADER -->
+        <mxCell id="leader" value="Leader Dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9ead3;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="260" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="leaderPanel" value="Sections:&#xa;Approve Instructors (table)&#xa;Post Session (form)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="310" width="250" height="90" as="geometry"/>
+        </mxCell>
+
+        <!-- INSTRUCTORS -->
+        <mxCell id="instructor" value="Instructor Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4cccc;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="260" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="instructorList" value="Grid:&#xa;Instructor Cards with:&#xa;- Name&#xa;- Photo&#xa;- Brief Info" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="310" width="250" height="80" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

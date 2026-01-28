@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Active Communities</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="home-icon" style="position: absolute; top: 20px; left: 20px;">
+      <a href="index.html">
+        <img src="https://img.icons8.com/ios-glyphs/90/000000/home--v1.png" alt="Home">
+      </a>
+    </div>
+    <h1>Active Communities</h1>
+  </header>
+
+  <section class="welcome">
+    <h2>Register to Join</h2>
+    <p>Sign up to book sessions and participate in our community.</p>
+  </section>
+
+  <main>
+    <form action="register.php" method="POST" enctype="multipart/form-data">
+      <label>First Name:<br><input type="text" name="firstname" required></label><br><br>
+      <label>Last Name:<br><input type="text" name="lastname" required></label><br><br>
+      <label>Email:<br><input type="email" name="email" required></label><br><br>
+      <label>Password:<br><input type="password" name="password" required></label><br><br>
+      <label>Confirm Password:<br><input type="password" name="confirm_password" required></label><br><br>
+      <label>Role:<br>
+        <select name="role" required>
+          <option value="user">Registered User</option>
+        </select>
+      </label><br><br>
+      <label>Upload Photo:<br><input type="file" name="photo" accept="image/*" required></label><br><br>
+      <button type="submit">Register</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>This website is for educational purposes only.</p>
+  </footer>
+</body>
+</html>

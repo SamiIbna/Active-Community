@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Submit a Review - Active Communities</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="home-icon">
+      <a href="index.html">
+        <img src="https://img.icons8.com/ios-glyphs/90/000000/home--v1.png" alt="Home" />
+      </a>
+    </div>
+    <h1>Active Communities</h1>
+  </header>
+
+  <section class="welcome">
+    <h2>Submit Your Review</h2>
+    <p>Tell us about your experience with the cycling session.</p>
+  </section>
+
+  <main class="main-container">
+    <div class="content-container">
+      <form action="review.php" method="POST">
+        <input type="hidden" name="email" id="user_email">
+        <input type="hidden" name="name" id="user_name">
+
+        <label for="session">Session:</label>
+        <select name="session" id="session" required></select>
+
+        <label for="rating">Rating:</label>
+        <select name="rating" id="rating" required>
+          <option value="">-- Select Rating --</option>
+          <option value="1">1 - Poor</option>
+          <option value="2">2 - Fair</option>
+          <option value="3">3 - Good</option>
+          <option value="4">4 - Very Good</option>
+          <option value="5">5 - Excellent</option>
+        </select>
+
+        <label for="comments">Comments:</label>
+        <textarea name="comments" id="comments" rows="4" required></textarea>
+
+        <button type="submit">Submit Review</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>This website is for educational purposes only.</p>
+  </footer>
+
+  <script>
+    const email = sessionStorage.getItem("email");
+    const name = sessionStorage.getItem("name");
+    const role = sessionStorage.getItem("role");
+
+    if (!email || role !== "user") {
+      alert("Only registered users can submit a review.");
+      window.location.href = "login.html";
+    } else {
+      document.getElementById("user_email").value = email;
+      document.getElementById("user_name").value = name || "User";
+
+      fetch("get_sessions.php")
+        .then(res => res.json())
+        .then(data => {
+          const select = document.getElementById("session");
+          data.sessions.forEach(s => {
+            const option = document.createElement("option");
+            option.value = s.title;
+            option.textContent = `${s.title} - ${s.date}`;
+            select.appendChild(option);
+          });
+        });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile - Active Communities</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="home-icon">
+      <a href="index.html">
+        <img src="https://img.icons8.com/ios-glyphs/90/000000/home--v1.png" alt="Home" />
+      </a>
+    </div>
+    <div id="login-area" class="login-area"></div>
+    <h1>Active Communities</h1>
+  </header>
+
+  <nav class="menu">
+    <h3>Navigation</h3>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="booking.php">Book Session</a></li>
+      <li><a href="approve-instructor.php">Instructor</a></li>
+      <li class="auth admin-only" style="display: none;"><a href="leader.html">Leader Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="register-prompt" style="display: none;">
+      <h2>You are not logged in</h2>
+      <p>
+        Please <a href="register.html">register</a> or
+        <a href="login.html">log in</a> to access your profile.
+      </p>
+    </section>
+
+    <section id="profile-section" style="display: none;">
+      <h2>Your Profile</h2>
+      <p><strong>Name:</strong> <span id="user-name"></span></p>
+      <p><strong>Email:</strong> <span id="user-email"></span></p>
+      <p><strong>Role:</strong> <span id="user-role"></span></p>
+      <button onclick="alert('Profile edit coming soon')">Edit Profile</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>This website is for educational purposes only.</p>
+  </footer>
+</body>
+</html>

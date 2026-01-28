@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instructors - Active Communities</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="home-icon">
+      <a href="index.html">
+        <img src="https://img.icons8.com/ios-glyphs/90/000000/home--v1.png" alt="Home"/>
+      </a>
+    </div>
+    <h1>Active Communities</h1>
+  </header>
+
+  <section class="welcome">
+    <h2>Our Cycling Instructors</h2>
+    <p>Meet the experienced cyclists helping you gain confidence.</p>
+  </section>
+
+  <main class="main-container">
+    <div class="content-container" id="instructor-list">
+      <!-- Instructors will be loaded here -->
+    </div>
+  </main>
+
+  <footer>
+    <p>This website is for educational purposes only.</p>
+  </footer>
+
+  <script>
+    fetch("get_instructors.php")
+      .then(res => res.json())
+      .then(data => {
+        const container = document.getElementById("instructor-list");
+        if (data.length === 0) {
+          container.innerHTML = "<p>No instructors available.</p>";
+        } else {
+          container.innerHTML = data.map(i => `
+            <div style="border: 1px solid #ccc; margin: 10px; padding: 15px;">
+              <img src="uploads/${i.photo}" alt="Instructor Photo" style="max-width: 150px; border-radius: 50%;">
+              <h3>${i.firstname} ${i.lastname}</h3>
+              <p>Email: ${i.email}</p>
+            </div>
+          `).join('');
+        }
+      })
+      .catch(err => {
+        document.getElementById("instructor-list").innerHTML = "<p>Error loading instructors.</p>";
+        console.error("Failed to load instructors:", err);
+      });
+  </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Session - Active Communities</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body> 
+  <header>
+    <div class="home-icon">
+      <a href="index.html">
+        <img src="https://img.icons8.com/ios-glyphs/90/000000/home--v1.png" alt="Home" />
+      </a>
+    </div>
+    <h1>Active Communities</h1>
+  </header>
+
+  <section class="welcome">
+    <h2>Book a Cycling Session</h2>
+    <p>Select your session and instructor. You must be logged in as a user.</p>
+  </section>
+
+  <main class="main-container">
+    <div class="content-container">
+      <section>
+        <form action="book-session.php" method="POST">
+          <label for="session_id">Choose a Session:</label>
+          <select name="session_id" id="session_id" required></select>
+
+          <label for="instructor_id">Choose Instructor:</label>
+          <select name="instructor_id" id="instructor_id" required></select>
+
+          <input type="hidden" name="user_email" id="user_email">
+          <button type="submit">Book Session</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>This website is for educational purposes only.</p>
+  </footer>
+
+  <script>
+    const email = localStorage.getItem("email");
+    const role = localStorage.getItem("role");
+
+    if (!email || role !== "user") {
+      alert("Only registered users can book sessions.");
+      window.location.href = "login.html";
+    } else {
+      document.getElementById("user_email").value = email;
+    }
+
+    fetch("get-session.php")
+      .then(res => res.json())
+      .then(data => {
+        const sessionSelect = document.getElementById("session_id");
+        data.sessions.forEach(s => {
+          const option = document.createElement("option");
+          option.value = s.id;
+          option.textContent = `${s.title} - ${s.date} - ${s.location}`;
+          sessionSelect.appendChild(option);
+        });
+
+        const instructorSelect = document.getElementById("instructor_id");
+        data.instructors.forEach(i => {
+          const option = document.createElement("option");
+          option.value = i.id;
+          option.textContent = `${i.firstname} ${i.lastname}`;
+          instructorSelect.appendChild(option);
+        });
+      });
+  </script>
+</body>
+</html>

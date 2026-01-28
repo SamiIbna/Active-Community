@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Active Communities</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="home-icon" style="position: absolute; top: 20px; left: 20px;">
+      <a href="index.html">
+        <img src="https://img.icons8.com/ios-glyphs/90/000000/home--v1.png" alt="Home">
+      </a>
+    </div>
+    <h1>Active Communities</h1>
+  </header>
+
+  <section class="welcome">
+    <h2>Log In to Your Account</h2>
+    <p>Access your bookings and cycling sessions.</p>
+  </section>
+
+  <main>
+    <form action="login.php" method="POST">
+      <label>Email:<br><input type="email" name="email" required></label><br><br>
+      <label>Password:<br><input type="password" name="password" required></label><br><br>
+      <label>Role:<br>
+        <select name="role" required>
+          <option value="user">Registered User</option>
+          <option value="instructor">Instructor</option>
+        </select>
+      </label><br><br>
+      <button type="submit">Login</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>This website is for educational purposes only.</p>
+  </footer>
+</body>
+</html>
